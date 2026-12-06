@@ -205,4 +205,3 @@ Pour des questions sur :
 
 ---
 
-**Bon travail sur ce projet d'importance ! 🚀**
